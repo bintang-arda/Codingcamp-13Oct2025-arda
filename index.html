@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Todo List - Arda</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1 class="title">My To-Do List</h1>
+
+    <!-- Form input -->
+    <form id="todo-form" class="todo-form" autocomplete="off">
+      <div class="form-row">
+        <label for="todo-text" class="sr-only">Tugas</label>
+        <input id="todo-text" type="text" placeholder="Tulis tugas..." required />
+      </div>
+      <div class="form-row">
+        <label for="todo-date" class="sr-only">Tanggal</label>
+        <input id="todo-date" type="date" />
+      </div>
+      <button type="submit" class="btn primary">Tambah</button>
+    </form>
+
+    <!-- Filter area -->
+    <section class="filter-row">
+      <input id="filter-text" type="text" placeholder="Cari tugas..." />
+      <input id="filter-date" type="date" />
+      <button id="clear-filters" class="btn">Hapus Filter</button>
+    </section>
+
+    <!-- List -->
+    <section>
+      <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+      <p id="empty-msg" class="empty-msg">Belum ada tugas. Tambahkan tugas di atas.</p>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
